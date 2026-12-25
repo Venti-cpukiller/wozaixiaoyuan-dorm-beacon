@@ -1,0 +1,19 @@
+# Build output
+bin/
+obj/
+dist*/
+publish/
+*.log
+
+# Local runtime state (never commit personal settings)
+settings.json
+env-check.json
+crash.log
+*.tmp
+*.bak
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.suo
